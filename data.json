@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "full_name": "Петров Петр Петрович",
+    "discipline": "Программирование",
+    "teacher": "Суханов А.Я.",
+    "semester": 5,
+    "grade": 4,
+    "age": 25
+  },
+  {
+    "id": 2,
+    "full_name": "string",
+    "discipline": "string",
+    "teacher": "string",
+    "semester": 3,
+    "grade": 4,
+    "age": 55
+  },
+  {
+    "id": 3,
+    "full_name": "Семенов Семен Семенович",
+    "discipline": "Программирование",
+    "teacher": "Суханов А.Я.",
+    "semester": 2,
+    "grade": 4,
+    "age": 20
+  }
+]
